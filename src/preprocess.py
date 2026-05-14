@@ -14,11 +14,13 @@ from data_loader import load_data
 # Solar Radiation
 # Rainfall
 
+TARGETS= ["AirT_2m", "RH_2m", "Pressure_1", "WndSpd_2m", ""]
+
 weather_path="data/raw/Project 5 Mesonet Dataset.csv"
 
 def preprocess_data():
     data=load_data(weather_path)
-    
+
     scaler=MinMaxScaler()
     scaled_data=scaler.fit_transform(data)
-    return 
+    return scaled_data
